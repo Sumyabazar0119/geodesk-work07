@@ -1,9 +1,9 @@
-GeoDesk GIS — API Reference
+GeoDesk GIS — Documentation
 ===========================
 
-GeoDesk-ийн Geo Processing Engine-ийн нийтийн Python API. Энэ лавлах нь
-``src/geodesk`` доторх docstring-оос ``sphinx-build -W`` (анхааруулгагүй)
-горимоор GitLab CI-д автоматаар үүсдэг.
+GeoDesk-ийн Geo Processing Engine-ийн баримтыг Diátaxis-ийн дагуу дөрвөн
+хэсэгт тусад нь хуваасан: тутор, заавар (how-to), лавлах (reference),
+тайлбар (explanation).
 
 .. code-block:: python
 
@@ -21,11 +21,32 @@ GeoDesk-ийн Geo Processing Engine-ийн нийтийн Python API. Энэ л
    print(contour_layer.elevations())   # [1351.0, 1352.0, 1353.0]
 
 .. toctree::
-   :maxdepth: 2
-   :caption: API
+   :maxdepth: 1
+   :caption: Tutorial (сурах)
 
+   tutorial
+
+.. toctree::
+   :maxdepth: 1
+   :caption: How-to (даалгавар хийх)
+
+   howto/interval
+   howto/nodata
+   howto/size
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Reference (лавлах)
+
+   reference_symbols
    api
    contour_api
+
+.. toctree::
+   :maxdepth: 1
+   :caption: UX writing (microcopy)
+
+   microcopy
 
 .. toctree::
    :maxdepth: 1

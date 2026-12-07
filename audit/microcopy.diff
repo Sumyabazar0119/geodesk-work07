@@ -1,0 +1,9 @@
+--- before
++++ after
+@@ -1,3 +1,3 @@
+-[error] interval_m must be a finite number >= 0.5 m, got 0.1.
+-[empty] No layers loaded. Layer list is empty because no data source has been added to the current project yet.
+-[hint] To generate contours the user must first select a DEM raster layer in the layer panel and then specify the contour interval parameter in meters.
++[error] Хаялбарын алхам 0.1 м байна. 0.5 м ба түүнээс их утга оруулна уу.
++[empty] Давхарга алга. Файлаа энд чирж оруулна уу.
++[hint] DEM давхаргаа сонгоод алхмаа (м) оруулна уу. Жишээ: 1 м.
